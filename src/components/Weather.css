@@ -1,0 +1,265 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.skycast-shell {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.25rem;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #0284c7);
+  transition: background 0.4s ease;
+}
+
+.skycast-shell.theme-clear {
+  background: linear-gradient(135deg, #0369a1, #0ea5e9, #38bdf8);
+}
+
+.skycast-shell.theme-clouds {
+  background: linear-gradient(135deg, #334155, #475569, #64748b);
+}
+
+.skycast-shell.theme-rain,
+.skycast-shell.theme-drizzle {
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0f766e);
+}
+
+.skycast-shell.theme-thunderstorm {
+  background: linear-gradient(135deg, #1e1b4b, #312e81, #4c1d95);
+}
+
+.skycast-card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.75rem;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.35);
+}
+
+.skycast-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.skycast-top h1 {
+  font-size: 1.7rem;
+  color: #0f172a;
+}
+
+.skycast-top p {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-top: 0.2rem;
+}
+
+.unit-switch {
+  display: flex;
+  background: #e2e8f0;
+  padding: 0.2rem;
+  border-radius: 999px;
+}
+
+.unit-switch button {
+  border: none;
+  background: transparent;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+}
+
+.unit-switch button.active {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.search-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.search-row input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.search-row input:focus {
+  outline: none;
+  border-color: #0284c7;
+}
+
+.search-row button {
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 10px;
+  background: #0284c7;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-row button:hover {
+  background: #0369a1;
+}
+
+.search-row button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.quick-chips,
+.recent-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+
+.chip-btn,
+.recent-pill {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1e293b;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.chip-btn:hover,
+.recent-pill:hover {
+  background: #e0f2fe;
+  border-color: #0284c7;
+}
+
+.recent-strip span {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.alert-banner {
+  background: #fef2f2;
+  color: #991b1b;
+  border-left: 4px solid #ef4444;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.forecast-view {
+  margin-top: 0.5rem;
+}
+
+.place-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.place-header h2 {
+  font-size: 1.45rem;
+  color: #0f172a;
+}
+
+.badge {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.condition-text {
+  text-align: center;
+  text-transform: capitalize;
+  color: #475569;
+  margin-top: 0.25rem;
+}
+
+.hero-temp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.hero-temp-value {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.7rem;
+}
+
+.tile {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.tile span {
+  font-size: 0.78rem;
+  color: #64748b;
+}
+
+.tile strong {
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+@media (max-width: 600px) {
+  .telemetry-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .skycast-card {
+    padding: 1.25rem;
+  }
+
+  .skycast-top {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .unit-switch {
+    align-self: flex-start;
+  }
+
+  .search-row {
+    flex-direction: column;
+  }
+
+  .telemetry-grid {
+    grid-template-columns: 1fr;
+  }
+}
