@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/skycast-react/static/css/main.43d10a25.css",
+    "main.js": "/skycast-react/static/js/main.74f96e26.js",
+    "static/js/453.d28df2a3.chunk.js": "/skycast-react/static/js/453.d28df2a3.chunk.js",
+    "index.html": "/skycast-react/index.html",
+    "main.43d10a25.css.map": "/skycast-react/static/css/main.43d10a25.css.map",
+    "main.74f96e26.js.map": "/skycast-react/static/js/main.74f96e26.js.map",
+    "453.d28df2a3.chunk.js.map": "/skycast-react/static/js/453.d28df2a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.43d10a25.css",
+    "static/js/main.74f96e26.js"
+  ]
+}
